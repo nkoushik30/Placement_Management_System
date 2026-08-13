@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>terms_conditions_accept</fullName>
+    <active>true</active>
+    <description>you must accept terms and conditions</description>
+    <errorConditionFormula>NOT( terms_conditions__c )</errorConditionFormula>
+    <errorDisplayField>terms_conditions__c</errorDisplayField>
+    <errorMessage>You Must accept terms and conditions we cannot process you further until you accept it</errorMessage>
+</ValidationRule>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Status__c</fullName>
+    <label>Application Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New Application</fullName>
+                <default>false</default>
+                <label>New Application</label>
+            </value>
+            <value>
+                <fullName>Resume Screening</fullName>
+                <default>false</default>
+                <label>Resume Screening</label>
+            </value>
+            <value>
+                <fullName>HR Phone</fullName>
+                <default>false</default>
+                <label>HR Phone</label>
+            </value>
+            <value>
+                <fullName>ScreenHiring</fullName>
+                <default>false</default>
+                <label>ScreenHiring</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>InterviewPanel / Technical Assessment</fullName>
+                <default>false</default>
+                <label>InterviewPanel / Technical Assessment</label>
+            </value>
+            <value>
+                <fullName>Final RoundOffer</fullName>
+                <default>false</default>
+                <label>Final RoundOffer</label>
+            </value>
+            <value>
+                <fullName>ExtendedOffer</fullName>
+                <default>false</default>
+                <label>ExtendedOffer</label>
+            </value>
+            <value>
+                <fullName>AcceptedOffer</fullName>
+                <default>false</default>
+                <label>AcceptedOffer</label>
+            </value>
+            <value>
+                <fullName>DeclinedRejected</fullName>
+                <default>false</default>
+                <label>DeclinedRejected</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

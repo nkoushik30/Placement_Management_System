@@ -1,0 +1,2410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Student_Skills__c</fullName>
+    <label>Student Skills</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>.NET</fullName>
+                <default>false</default>
+                <label>.NET</label>
+            </value>
+            <value>
+                <fullName>3D Printing</fullName>
+                <default>false</default>
+                <label>3D Printing</label>
+            </value>
+            <value>
+                <fullName>5G</fullName>
+                <default>false</default>
+                <label>5G</label>
+            </value>
+            <value>
+                <fullName>6G</fullName>
+                <default>false</default>
+                <label>6G</label>
+            </value>
+            <value>
+                <fullName>Abaqus</fullName>
+                <default>false</default>
+                <label>Abaqus</label>
+            </value>
+            <value>
+                <fullName>Additive Manufacturing</fullName>
+                <default>false</default>
+                <label>Additive Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Aerodynamics</fullName>
+                <default>false</default>
+                <label>Aerodynamics</label>
+            </value>
+            <value>
+                <fullName>Aeronautical Engineering</fullName>
+                <default>false</default>
+                <label>Aeronautical Engineering</label>
+            </value>
+            <value>
+                <fullName>Aerospace Engineering</fullName>
+                <default>false</default>
+                <label>Aerospace Engineering</label>
+            </value>
+            <value>
+                <fullName>Agile</fullName>
+                <default>false</default>
+                <label>Agile</label>
+            </value>
+            <value>
+                <fullName>Agricultural Engineering</fullName>
+                <default>false</default>
+                <label>Agricultural Engineering</label>
+            </value>
+            <value>
+                <fullName>Agricultural Robotics</fullName>
+                <default>false</default>
+                <label>Agricultural Robotics</label>
+            </value>
+            <value>
+                <fullName>AI Agents</fullName>
+                <default>false</default>
+                <label>AI Agents</label>
+            </value>
+            <value>
+                <fullName>Aircraft Design</fullName>
+                <default>false</default>
+                <label>Aircraft Design</label>
+            </value>
+            <value>
+                <fullName>Air Pollution Control</fullName>
+                <default>false</default>
+                <label>Air Pollution Control</label>
+            </value>
+            <value>
+                <fullName>Algorithms</fullName>
+                <default>false</default>
+                <label>Algorithms</label>
+            </value>
+            <value>
+                <fullName>Analog Electronics</fullName>
+                <default>false</default>
+                <label>Analog Electronics</label>
+            </value>
+            <value>
+                <fullName>Analytical Thinking</fullName>
+                <default>false</default>
+                <label>Analytical Thinking</label>
+            </value>
+            <value>
+                <fullName>Android</fullName>
+                <default>false</default>
+                <label>Android</label>
+            </value>
+            <value>
+                <fullName>Angular</fullName>
+                <default>false</default>
+                <label>Angular</label>
+            </value>
+            <value>
+                <fullName>Ansible</fullName>
+                <default>false</default>
+                <label>Ansible</label>
+            </value>
+            <value>
+                <fullName>ANSYS</fullName>
+                <default>false</default>
+                <label>ANSYS</label>
+            </value>
+            <value>
+                <fullName>Apache Airflow</fullName>
+                <default>false</default>
+                <label>Apache Airflow</label>
+            </value>
+            <value>
+                <fullName>Apache Kafka</fullName>
+                <default>false</default>
+                <label>Apache Kafka</label>
+            </value>
+            <value>
+                <fullName>Apache Spark</fullName>
+                <default>false</default>
+                <label>Apache Spark</label>
+            </value>
+            <value>
+                <fullName>Apex</fullName>
+                <default>false</default>
+                <label>Apex</label>
+            </value>
+            <value>
+                <fullName>Application Security</fullName>
+                <default>false</default>
+                <label>Application Security</label>
+            </value>
+            <value>
+                <fullName>Architectural Engineering</fullName>
+                <default>false</default>
+                <label>Architectural Engineering</label>
+            </value>
+            <value>
+                <fullName>Arduino</fullName>
+                <default>false</default>
+                <label>Arduino</label>
+            </value>
+            <value>
+                <fullName>ARM</fullName>
+                <default>false</default>
+                <label>ARM</label>
+            </value>
+            <value>
+                <fullName>Artificial Intelligence</fullName>
+                <default>false</default>
+                <label>Artificial Intelligence</label>
+            </value>
+            <value>
+                <fullName>ASIC</fullName>
+                <default>false</default>
+                <label>ASIC</label>
+            </value>
+            <value>
+                <fullName>ASP.NET</fullName>
+                <default>false</default>
+                <label>ASP.NET</label>
+            </value>
+            <value>
+                <fullName>Aspen HYSYS</fullName>
+                <default>false</default>
+                <label>Aspen HYSYS</label>
+            </value>
+            <value>
+                <fullName>Aspen Plus</fullName>
+                <default>false</default>
+                <label>Aspen Plus</label>
+            </value>
+            <value>
+                <fullName>Astronautical Engineering</fullName>
+                <default>false</default>
+                <label>Astronautical Engineering</label>
+            </value>
+            <value>
+                <fullName>Augmented Reality</fullName>
+                <default>false</default>
+                <label>Augmented Reality</label>
+            </value>
+            <value>
+                <fullName>Aura Components</fullName>
+                <default>false</default>
+                <label>Aura Components</label>
+            </value>
+            <value>
+                <fullName>AutoCAD</fullName>
+                <default>false</default>
+                <label>AutoCAD</label>
+            </value>
+            <value>
+                <fullName>Automotive Design</fullName>
+                <default>false</default>
+                <label>Automotive Design</label>
+            </value>
+            <value>
+                <fullName>Automotive Engineering</fullName>
+                <default>false</default>
+                <label>Automotive Engineering</label>
+            </value>
+            <value>
+                <fullName>AUV</fullName>
+                <default>false</default>
+                <label>AUV</label>
+            </value>
+            <value>
+                <fullName>Avionics</fullName>
+                <default>false</default>
+                <label>Avionics</label>
+            </value>
+            <value>
+                <fullName>AWS</fullName>
+                <default>false</default>
+                <label>AWS</label>
+            </value>
+            <value>
+                <fullName>Azure</fullName>
+                <default>false</default>
+                <label>Azure</label>
+            </value>
+            <value>
+                <fullName>Azure Functions</fullName>
+                <default>false</default>
+                <label>Azure Functions</label>
+            </value>
+            <value>
+                <fullName>Azure SQL</fullName>
+                <default>false</default>
+                <label>Azure SQL</label>
+            </value>
+            <value>
+                <fullName>Backend Development</fullName>
+                <default>false</default>
+                <label>Backend Development</label>
+            </value>
+            <value>
+                <fullName>Batch Apex</fullName>
+                <default>false</default>
+                <label>Batch Apex</label>
+            </value>
+            <value>
+                <fullName>Battery Technology</fullName>
+                <default>false</default>
+                <label>Battery Technology</label>
+            </value>
+            <value>
+                <fullName>BigQuery</fullName>
+                <default>false</default>
+                <label>BigQuery</label>
+            </value>
+            <value>
+                <fullName>BIM</fullName>
+                <default>false</default>
+                <label>BIM</label>
+            </value>
+            <value>
+                <fullName>Biochemistry</fullName>
+                <default>false</default>
+                <label>Biochemistry</label>
+            </value>
+            <value>
+                <fullName>Bioinformatics</fullName>
+                <default>false</default>
+                <label>Bioinformatics</label>
+            </value>
+            <value>
+                <fullName>Biomaterials</fullName>
+                <default>false</default>
+                <label>Biomaterials</label>
+            </value>
+            <value>
+                <fullName>Biomechanics</fullName>
+                <default>false</default>
+                <label>Biomechanics</label>
+            </value>
+            <value>
+                <fullName>Biomedical Engineering</fullName>
+                <default>false</default>
+                <label>Biomedical Engineering</label>
+            </value>
+            <value>
+                <fullName>Bioprocess Engineering</fullName>
+                <default>false</default>
+                <label>Bioprocess Engineering</label>
+            </value>
+            <value>
+                <fullName>Biosensors</fullName>
+                <default>false</default>
+                <label>Biosensors</label>
+            </value>
+            <value>
+                <fullName>Biotechnology</fullName>
+                <default>false</default>
+                <label>Biotechnology</label>
+            </value>
+            <value>
+                <fullName>Blockchain</fullName>
+                <default>false</default>
+                <label>Blockchain</label>
+            </value>
+            <value>
+                <fullName>Bridge Engineering</fullName>
+                <default>false</default>
+                <label>Bridge Engineering</label>
+            </value>
+            <value>
+                <fullName>Building Systems</fullName>
+                <default>false</default>
+                <label>Building Systems</label>
+            </value>
+            <value>
+                <fullName>Business Analysis</fullName>
+                <default>false</default>
+                <label>Business Analysis</label>
+            </value>
+            <value>
+                <fullName>Business Process Management</fullName>
+                <default>false</default>
+                <label>Business Process Management</label>
+            </value>
+            <value>
+                <fullName>C</fullName>
+                <default>false</default>
+                <label>C</label>
+            </value>
+            <value>
+                <fullName>C#</fullName>
+                <default>false</default>
+                <label>C#</label>
+            </value>
+            <value>
+                <fullName>C++</fullName>
+                <default>false</default>
+                <label>C++</label>
+            </value>
+            <value>
+                <fullName>CAD</fullName>
+                <default>false</default>
+                <label>CAD</label>
+            </value>
+            <value>
+                <fullName>CAE</fullName>
+                <default>false</default>
+                <label>CAE</label>
+            </value>
+            <value>
+                <fullName>CAM</fullName>
+                <default>false</default>
+                <label>CAM</label>
+            </value>
+            <value>
+                <fullName>Carbon Capture</fullName>
+                <default>false</default>
+                <label>Carbon Capture</label>
+            </value>
+            <value>
+                <fullName>Cassandra</fullName>
+                <default>false</default>
+                <label>Cassandra</label>
+            </value>
+            <value>
+                <fullName>Casting</fullName>
+                <default>false</default>
+                <label>Casting</label>
+            </value>
+            <value>
+                <fullName>CATIA</fullName>
+                <default>false</default>
+                <label>CATIA</label>
+            </value>
+            <value>
+                <fullName>Ceramics</fullName>
+                <default>false</default>
+                <label>Ceramics</label>
+            </value>
+            <value>
+                <fullName>CFD</fullName>
+                <default>false</default>
+                <label>CFD</label>
+            </value>
+            <value>
+                <fullName>Chemical Engineering</fullName>
+                <default>false</default>
+                <label>Chemical Engineering</label>
+            </value>
+            <value>
+                <fullName>Chemical Reaction Engineering</fullName>
+                <default>false</default>
+                <label>Chemical Reaction Engineering</label>
+            </value>
+            <value>
+                <fullName>CI/CD</fullName>
+                <default>false</default>
+                <label>CI/CD</label>
+            </value>
+            <value>
+                <fullName>Circuit Design</fullName>
+                <default>false</default>
+                <label>Circuit Design</label>
+            </value>
+            <value>
+                <fullName>Civil 3D</fullName>
+                <default>false</default>
+                <label>Civil 3D</label>
+            </value>
+            <value>
+                <fullName>Civil Engineering</fullName>
+                <default>false</default>
+                <label>Civil Engineering</label>
+            </value>
+            <value>
+                <fullName>Clean Code</fullName>
+                <default>false</default>
+                <label>Clean Code</label>
+            </value>
+            <value>
+                <fullName>Cloud Computing</fullName>
+                <default>false</default>
+                <label>Cloud Computing</label>
+            </value>
+            <value>
+                <fullName>Cloud Run</fullName>
+                <default>false</default>
+                <label>Cloud Run</label>
+            </value>
+            <value>
+                <fullName>Cloud Security</fullName>
+                <default>false</default>
+                <label>Cloud Security</label>
+            </value>
+            <value>
+                <fullName>CNC</fullName>
+                <default>false</default>
+                <label>CNC</label>
+            </value>
+            <value>
+                <fullName>CNC Machining</fullName>
+                <default>false</default>
+                <label>CNC Machining</label>
+            </value>
+            <value>
+                <fullName>Communication</fullName>
+                <default>false</default>
+                <label>Communication</label>
+            </value>
+            <value>
+                <fullName>Composite Materials</fullName>
+                <default>false</default>
+                <label>Composite Materials</label>
+            </value>
+            <value>
+                <fullName>Computer Architecture</fullName>
+                <default>false</default>
+                <label>Computer Architecture</label>
+            </value>
+            <value>
+                <fullName>Computer Engineering</fullName>
+                <default>false</default>
+                <label>Computer Engineering</label>
+            </value>
+            <value>
+                <fullName>Computer Networks</fullName>
+                <default>false</default>
+                <label>Computer Networks</label>
+            </value>
+            <value>
+                <fullName>Computer Vision</fullName>
+                <default>false</default>
+                <label>Computer Vision</label>
+            </value>
+            <value>
+                <fullName>Concrete Design</fullName>
+                <default>false</default>
+                <label>Concrete Design</label>
+            </value>
+            <value>
+                <fullName>Construction Engineering</fullName>
+                <default>false</default>
+                <label>Construction Engineering</label>
+            </value>
+            <value>
+                <fullName>Control Systems</fullName>
+                <default>false</default>
+                <label>Control Systems</label>
+            </value>
+            <value>
+                <fullName>Corrosion Engineering</fullName>
+                <default>false</default>
+                <label>Corrosion Engineering</label>
+            </value>
+            <value>
+                <fullName>Cosmos DB</fullName>
+                <default>false</default>
+                <label>Cosmos DB</label>
+            </value>
+            <value>
+                <fullName>Creo</fullName>
+                <default>false</default>
+                <label>Creo</label>
+            </value>
+            <value>
+                <fullName>CRISPR</fullName>
+                <default>false</default>
+                <label>CRISPR</label>
+            </value>
+            <value>
+                <fullName>Critical Thinking</fullName>
+                <default>false</default>
+                <label>Critical Thinking</label>
+            </value>
+            <value>
+                <fullName>CRM</fullName>
+                <default>false</default>
+                <label>CRM</label>
+            </value>
+            <value>
+                <fullName>Cryptography</fullName>
+                <default>false</default>
+                <label>Cryptography</label>
+            </value>
+            <value>
+                <fullName>CSS</fullName>
+                <default>false</default>
+                <label>CSS</label>
+            </value>
+            <value>
+                <fullName>CT Imaging</fullName>
+                <default>false</default>
+                <label>CT Imaging</label>
+            </value>
+            <value>
+                <fullName>Cybersecurity</fullName>
+                <default>false</default>
+                <label>Cybersecurity</label>
+            </value>
+            <value>
+                <fullName>Cypress</fullName>
+                <default>false</default>
+                <label>Cypress</label>
+            </value>
+            <value>
+                <fullName>Dart</fullName>
+                <default>false</default>
+                <label>Dart</label>
+            </value>
+            <value>
+                <fullName>Data Analysis</fullName>
+                <default>false</default>
+                <label>Data Analysis</label>
+            </value>
+            <value>
+                <fullName>Data Analytics</fullName>
+                <default>false</default>
+                <label>Data Analytics</label>
+            </value>
+            <value>
+                <fullName>Database Design</fullName>
+                <default>false</default>
+                <label>Database Design</label>
+            </value>
+            <value>
+                <fullName>Databricks</fullName>
+                <default>false</default>
+                <label>Databricks</label>
+            </value>
+            <value>
+                <fullName>Data Lakes</fullName>
+                <default>false</default>
+                <label>Data Lakes</label>
+            </value>
+            <value>
+                <fullName>Data Mining</fullName>
+                <default>false</default>
+                <label>Data Mining</label>
+            </value>
+            <value>
+                <fullName>Data Modeling</fullName>
+                <default>false</default>
+                <label>Data Modeling</label>
+            </value>
+            <value>
+                <fullName>Data Structures</fullName>
+                <default>false</default>
+                <label>Data Structures</label>
+            </value>
+            <value>
+                <fullName>Data Visualization</fullName>
+                <default>false</default>
+                <label>Data Visualization</label>
+            </value>
+            <value>
+                <fullName>Data Warehousing</fullName>
+                <default>false</default>
+                <label>Data Warehousing</label>
+            </value>
+            <value>
+                <fullName>Debugging</fullName>
+                <default>false</default>
+                <label>Debugging</label>
+            </value>
+            <value>
+                <fullName>Deep Learning</fullName>
+                <default>false</default>
+                <label>Deep Learning</label>
+            </value>
+            <value>
+                <fullName>Design Patterns</fullName>
+                <default>false</default>
+                <label>Design Patterns</label>
+            </value>
+            <value>
+                <fullName>Device Drivers</fullName>
+                <default>false</default>
+                <label>Device Drivers</label>
+            </value>
+            <value>
+                <fullName>DevOps</fullName>
+                <default>false</default>
+                <label>DevOps</label>
+            </value>
+            <value>
+                <fullName>DevSecOps</fullName>
+                <default>false</default>
+                <label>DevSecOps</label>
+            </value>
+            <value>
+                <fullName>DHCP</fullName>
+                <default>false</default>
+                <label>DHCP</label>
+            </value>
+            <value>
+                <fullName>Digital Electronics</fullName>
+                <default>false</default>
+                <label>Digital Electronics</label>
+            </value>
+            <value>
+                <fullName>Digital Forensics</fullName>
+                <default>false</default>
+                <label>Digital Forensics</label>
+            </value>
+            <value>
+                <fullName>Digital Twins</fullName>
+                <default>false</default>
+                <label>Digital Twins</label>
+            </value>
+            <value>
+                <fullName>Distributed Systems</fullName>
+                <default>false</default>
+                <label>Distributed Systems</label>
+            </value>
+            <value>
+                <fullName>Django</fullName>
+                <default>false</default>
+                <label>Django</label>
+            </value>
+            <value>
+                <fullName>DNS</fullName>
+                <default>false</default>
+                <label>DNS</label>
+            </value>
+            <value>
+                <fullName>Docker</fullName>
+                <default>false</default>
+                <label>Docker</label>
+            </value>
+            <value>
+                <fullName>Drilling Engineering</fullName>
+                <default>false</default>
+                <label>Drilling Engineering</label>
+            </value>
+            <value>
+                <fullName>Drone Technology</fullName>
+                <default>false</default>
+                <label>Drone Technology</label>
+            </value>
+            <value>
+                <fullName>DynamoDB</fullName>
+                <default>false</default>
+                <label>DynamoDB</label>
+            </value>
+            <value>
+                <fullName>EC2</fullName>
+                <default>false</default>
+                <label>EC2</label>
+            </value>
+            <value>
+                <fullName>ECG</fullName>
+                <default>false</default>
+                <label>ECG</label>
+            </value>
+            <value>
+                <fullName>Edge Computing</fullName>
+                <default>false</default>
+                <label>Edge Computing</label>
+            </value>
+            <value>
+                <fullName>EEG</fullName>
+                <default>false</default>
+                <label>EEG</label>
+            </value>
+            <value>
+                <fullName>Elasticsearch</fullName>
+                <default>false</default>
+                <label>Elasticsearch</label>
+            </value>
+            <value>
+                <fullName>Electrical Engineering</fullName>
+                <default>false</default>
+                <label>Electrical Engineering</label>
+            </value>
+            <value>
+                <fullName>Electric Vehicles</fullName>
+                <default>false</default>
+                <label>Electric Vehicles</label>
+            </value>
+            <value>
+                <fullName>Electronics Engineering</fullName>
+                <default>false</default>
+                <label>Electronics Engineering</label>
+            </value>
+            <value>
+                <fullName>ELT</fullName>
+                <default>false</default>
+                <label>ELT</label>
+            </value>
+            <value>
+                <fullName>Embedded C</fullName>
+                <default>false</default>
+                <label>Embedded C</label>
+            </value>
+            <value>
+                <fullName>Embedded Systems</fullName>
+                <default>false</default>
+                <label>Embedded Systems</label>
+            </value>
+            <value>
+                <fullName>Encryption</fullName>
+                <default>false</default>
+                <label>Encryption</label>
+            </value>
+            <value>
+                <fullName>Energy Engineering</fullName>
+                <default>false</default>
+                <label>Energy Engineering</label>
+            </value>
+            <value>
+                <fullName>Energy Management</fullName>
+                <default>false</default>
+                <label>Energy Management</label>
+            </value>
+            <value>
+                <fullName>Energy Storage</fullName>
+                <default>false</default>
+                <label>Energy Storage</label>
+            </value>
+            <value>
+                <fullName>Enhanced Oil Recovery</fullName>
+                <default>false</default>
+                <label>Enhanced Oil Recovery</label>
+            </value>
+            <value>
+                <fullName>Environmental Engineering</fullName>
+                <default>false</default>
+                <label>Environmental Engineering</label>
+            </value>
+            <value>
+                <fullName>Environmental Management</fullName>
+                <default>false</default>
+                <label>Environmental Management</label>
+            </value>
+            <value>
+                <fullName>ERP</fullName>
+                <default>false</default>
+                <label>ERP</label>
+            </value>
+            <value>
+                <fullName>ESG</fullName>
+                <default>false</default>
+                <label>ESG</label>
+            </value>
+            <value>
+                <fullName>ESP32</fullName>
+                <default>false</default>
+                <label>ESP32</label>
+            </value>
+            <value>
+                <fullName>ETABS</fullName>
+                <default>false</default>
+                <label>ETABS</label>
+            </value>
+            <value>
+                <fullName>Ethereum</fullName>
+                <default>false</default>
+                <label>Ethereum</label>
+            </value>
+            <value>
+                <fullName>Ethical Hacking</fullName>
+                <default>false</default>
+                <label>Ethical Hacking</label>
+            </value>
+            <value>
+                <fullName>ETL</fullName>
+                <default>false</default>
+                <label>ETL</label>
+            </value>
+            <value>
+                <fullName>Express.js</fullName>
+                <default>false</default>
+                <label>Express.js</label>
+            </value>
+            <value>
+                <fullName>Failure Analysis</fullName>
+                <default>false</default>
+                <label>Failure Analysis</label>
+            </value>
+            <value>
+                <fullName>FastAPI</fullName>
+                <default>false</default>
+                <label>FastAPI</label>
+            </value>
+            <value>
+                <fullName>FEA</fullName>
+                <default>false</default>
+                <label>FEA</label>
+            </value>
+            <value>
+                <fullName>Fiber Optics</fullName>
+                <default>false</default>
+                <label>Fiber Optics</label>
+            </value>
+            <value>
+                <fullName>Figma</fullName>
+                <default>false</default>
+                <label>Figma</label>
+            </value>
+            <value>
+                <fullName>Firebase</fullName>
+                <default>false</default>
+                <label>Firebase</label>
+            </value>
+            <value>
+                <fullName>Firestore</fullName>
+                <default>false</default>
+                <label>Firestore</label>
+            </value>
+            <value>
+                <fullName>Firewalls</fullName>
+                <default>false</default>
+                <label>Firewalls</label>
+            </value>
+            <value>
+                <fullName>Firmware</fullName>
+                <default>false</default>
+                <label>Firmware</label>
+            </value>
+            <value>
+                <fullName>Flask</fullName>
+                <default>false</default>
+                <label>Flask</label>
+            </value>
+            <value>
+                <fullName>Flow Builder</fullName>
+                <default>false</default>
+                <label>Flow Builder</label>
+            </value>
+            <value>
+                <fullName>Fluid Mechanics</fullName>
+                <default>false</default>
+                <label>Fluid Mechanics</label>
+            </value>
+            <value>
+                <fullName>Flutter</fullName>
+                <default>false</default>
+                <label>Flutter</label>
+            </value>
+            <value>
+                <fullName>Food Processing</fullName>
+                <default>false</default>
+                <label>Food Processing</label>
+            </value>
+            <value>
+                <fullName>Forging</fullName>
+                <default>false</default>
+                <label>Forging</label>
+            </value>
+            <value>
+                <fullName>Foundation Engineering</fullName>
+                <default>false</default>
+                <label>Foundation Engineering</label>
+            </value>
+            <value>
+                <fullName>FPGA</fullName>
+                <default>false</default>
+                <label>FPGA</label>
+            </value>
+            <value>
+                <fullName>FreeRTOS</fullName>
+                <default>false</default>
+                <label>FreeRTOS</label>
+            </value>
+            <value>
+                <fullName>Frontend Development</fullName>
+                <default>false</default>
+                <label>Frontend Development</label>
+            </value>
+            <value>
+                <fullName>Fuel Cells</fullName>
+                <default>false</default>
+                <label>Fuel Cells</label>
+            </value>
+            <value>
+                <fullName>Full Stack Development</fullName>
+                <default>false</default>
+                <label>Full Stack Development</label>
+            </value>
+            <value>
+                <fullName>Functional Programming</fullName>
+                <default>false</default>
+                <label>Functional Programming</label>
+            </value>
+            <value>
+                <fullName>Generative AI</fullName>
+                <default>false</default>
+                <label>Generative AI</label>
+            </value>
+            <value>
+                <fullName>Genetic Engineering</fullName>
+                <default>false</default>
+                <label>Genetic Engineering</label>
+            </value>
+            <value>
+                <fullName>Genomics</fullName>
+                <default>false</default>
+                <label>Genomics</label>
+            </value>
+            <value>
+                <fullName>Geophysics</fullName>
+                <default>false</default>
+                <label>Geophysics</label>
+            </value>
+            <value>
+                <fullName>Geotechnical Engineering</fullName>
+                <default>false</default>
+                <label>Geotechnical Engineering</label>
+            </value>
+            <value>
+                <fullName>GIS</fullName>
+                <default>false</default>
+                <label>GIS</label>
+            </value>
+            <value>
+                <fullName>Git</fullName>
+                <default>false</default>
+                <label>Git</label>
+            </value>
+            <value>
+                <fullName>GitHub</fullName>
+                <default>false</default>
+                <label>GitHub</label>
+            </value>
+            <value>
+                <fullName>GitLab</fullName>
+                <default>false</default>
+                <label>GitLab</label>
+            </value>
+            <value>
+                <fullName>GNC</fullName>
+                <default>false</default>
+                <label>GNC</label>
+            </value>
+            <value>
+                <fullName>Go</fullName>
+                <default>false</default>
+                <label>Go</label>
+            </value>
+            <value>
+                <fullName>Google Cloud</fullName>
+                <default>false</default>
+                <label>Google Cloud</label>
+            </value>
+            <value>
+                <fullName>GraphQL</fullName>
+                <default>false</default>
+                <label>GraphQL</label>
+            </value>
+            <value>
+                <fullName>Green Building</fullName>
+                <default>false</default>
+                <label>Green Building</label>
+            </value>
+            <value>
+                <fullName>gRPC</fullName>
+                <default>false</default>
+                <label>gRPC</label>
+            </value>
+            <value>
+                <fullName>HAZOP</fullName>
+                <default>false</default>
+                <label>HAZOP</label>
+            </value>
+            <value>
+                <fullName>Health Informatics</fullName>
+                <default>false</default>
+                <label>Health Informatics</label>
+            </value>
+            <value>
+                <fullName>Heat Transfer</fullName>
+                <default>false</default>
+                <label>Heat Transfer</label>
+            </value>
+            <value>
+                <fullName>Hibernate</fullName>
+                <default>false</default>
+                <label>Hibernate</label>
+            </value>
+            <value>
+                <fullName>High Performance Computing</fullName>
+                <default>false</default>
+                <label>High Performance Computing</label>
+            </value>
+            <value>
+                <fullName>HMI</fullName>
+                <default>false</default>
+                <label>HMI</label>
+            </value>
+            <value>
+                <fullName>HTML</fullName>
+                <default>false</default>
+                <label>HTML</label>
+            </value>
+            <value>
+                <fullName>HVAC</fullName>
+                <default>false</default>
+                <label>HVAC</label>
+            </value>
+            <value>
+                <fullName>Hydraulics</fullName>
+                <default>false</default>
+                <label>Hydraulics</label>
+            </value>
+            <value>
+                <fullName>Hydrogen Energy</fullName>
+                <default>false</default>
+                <label>Hydrogen Energy</label>
+            </value>
+            <value>
+                <fullName>Hydrology</fullName>
+                <default>false</default>
+                <label>Hydrology</label>
+            </value>
+            <value>
+                <fullName>Hydropower</fullName>
+                <default>false</default>
+                <label>Hydropower</label>
+            </value>
+            <value>
+                <fullName>IAM</fullName>
+                <default>false</default>
+                <label>IAM</label>
+            </value>
+            <value>
+                <fullName>Incident Response</fullName>
+                <default>false</default>
+                <label>Incident Response</label>
+            </value>
+            <value>
+                <fullName>Industrial Engineering</fullName>
+                <default>false</default>
+                <label>Industrial Engineering</label>
+            </value>
+            <value>
+                <fullName>Industry 4.0</fullName>
+                <default>false</default>
+                <label>Industry 4.0</label>
+            </value>
+            <value>
+                <fullName>Information Security</fullName>
+                <default>false</default>
+                <label>Information Security</label>
+            </value>
+            <value>
+                <fullName>Injection Molding</fullName>
+                <default>false</default>
+                <label>Injection Molding</label>
+            </value>
+            <value>
+                <fullName>Integration Testing</fullName>
+                <default>false</default>
+                <label>Integration Testing</label>
+            </value>
+            <value>
+                <fullName>Internet of Things</fullName>
+                <default>false</default>
+                <label>Internet of Things</label>
+            </value>
+            <value>
+                <fullName>Inventory Management</fullName>
+                <default>false</default>
+                <label>Inventory Management</label>
+            </value>
+            <value>
+                <fullName>iOS</fullName>
+                <default>false</default>
+                <label>iOS</label>
+            </value>
+            <value>
+                <fullName>IoT</fullName>
+                <default>false</default>
+                <label>IoT</label>
+            </value>
+            <value>
+                <fullName>Irrigation Engineering</fullName>
+                <default>false</default>
+                <label>Irrigation Engineering</label>
+            </value>
+            <value>
+                <fullName>ITIL</fullName>
+                <default>false</default>
+                <label>ITIL</label>
+            </value>
+            <value>
+                <fullName>IT Infrastructure</fullName>
+                <default>false</default>
+                <label>IT Infrastructure</label>
+            </value>
+            <value>
+                <fullName>IT Support</fullName>
+                <default>false</default>
+                <label>IT Support</label>
+            </value>
+            <value>
+                <fullName>Java</fullName>
+                <default>false</default>
+                <label>Java</label>
+            </value>
+            <value>
+                <fullName>JavaScript</fullName>
+                <default>false</default>
+                <label>JavaScript</label>
+            </value>
+            <value>
+                <fullName>Jenkins</fullName>
+                <default>false</default>
+                <label>Jenkins</label>
+            </value>
+            <value>
+                <fullName>JSON</fullName>
+                <default>false</default>
+                <label>JSON</label>
+            </value>
+            <value>
+                <fullName>JUnit</fullName>
+                <default>false</default>
+                <label>JUnit</label>
+            </value>
+            <value>
+                <fullName>JWT</fullName>
+                <default>false</default>
+                <label>JWT</label>
+            </value>
+            <value>
+                <fullName>Kaizen</fullName>
+                <default>false</default>
+                <label>Kaizen</label>
+            </value>
+            <value>
+                <fullName>Kanban</fullName>
+                <default>false</default>
+                <label>Kanban</label>
+            </value>
+            <value>
+                <fullName>Keras</fullName>
+                <default>false</default>
+                <label>Keras</label>
+            </value>
+            <value>
+                <fullName>Kernel Development</fullName>
+                <default>false</default>
+                <label>Kernel Development</label>
+            </value>
+            <value>
+                <fullName>Kotlin</fullName>
+                <default>false</default>
+                <label>Kotlin</label>
+            </value>
+            <value>
+                <fullName>Kubernetes</fullName>
+                <default>false</default>
+                <label>Kubernetes</label>
+            </value>
+            <value>
+                <fullName>Lambda</fullName>
+                <default>false</default>
+                <label>Lambda</label>
+            </value>
+            <value>
+                <fullName>Leadership</fullName>
+                <default>false</default>
+                <label>Leadership</label>
+            </value>
+            <value>
+                <fullName>Lean Manufacturing</fullName>
+                <default>false</default>
+                <label>Lean Manufacturing</label>
+            </value>
+            <value>
+                <fullName>LEED</fullName>
+                <default>false</default>
+                <label>LEED</label>
+            </value>
+            <value>
+                <fullName>Life Cycle Assessment</fullName>
+                <default>false</default>
+                <label>Life Cycle Assessment</label>
+            </value>
+            <value>
+                <fullName>Lightning App Builder</fullName>
+                <default>false</default>
+                <label>Lightning App Builder</label>
+            </value>
+            <value>
+                <fullName>Lightning Data Service</fullName>
+                <default>false</default>
+                <label>Lightning Data Service</label>
+            </value>
+            <value>
+                <fullName>Lightning Web Components</fullName>
+                <default>false</default>
+                <label>Lightning Web Components</label>
+            </value>
+            <value>
+                <fullName>Linux</fullName>
+                <default>false</default>
+                <label>Linux</label>
+            </value>
+            <value>
+                <fullName>LLM</fullName>
+                <default>false</default>
+                <label>LLM</label>
+            </value>
+            <value>
+                <fullName>Logistics</fullName>
+                <default>false</default>
+                <label>Logistics</label>
+            </value>
+            <value>
+                <fullName>LoRaWAN</fullName>
+                <default>false</default>
+                <label>LoRaWAN</label>
+            </value>
+            <value>
+                <fullName>LTE</fullName>
+                <default>false</default>
+                <label>LTE</label>
+            </value>
+            <value>
+                <fullName>LWC</fullName>
+                <default>false</default>
+                <label>LWC</label>
+            </value>
+            <value>
+                <fullName>Machine Design</fullName>
+                <default>false</default>
+                <label>Machine Design</label>
+            </value>
+            <value>
+                <fullName>Machine Learning</fullName>
+                <default>false</default>
+                <label>Machine Learning</label>
+            </value>
+            <value>
+                <fullName>Manufacturing Engineering</fullName>
+                <default>false</default>
+                <label>Manufacturing Engineering</label>
+            </value>
+            <value>
+                <fullName>Marine Engineering</fullName>
+                <default>false</default>
+                <label>Marine Engineering</label>
+            </value>
+            <value>
+                <fullName>Marine Robotics</fullName>
+                <default>false</default>
+                <label>Marine Robotics</label>
+            </value>
+            <value>
+                <fullName>Materials Engineering</fullName>
+                <default>false</default>
+                <label>Materials Engineering</label>
+            </value>
+            <value>
+                <fullName>Materials Science</fullName>
+                <default>false</default>
+                <label>Materials Science</label>
+            </value>
+            <value>
+                <fullName>MATLAB</fullName>
+                <default>false</default>
+                <label>MATLAB</label>
+            </value>
+            <value>
+                <fullName>Mechanical Design</fullName>
+                <default>false</default>
+                <label>Mechanical Design</label>
+            </value>
+            <value>
+                <fullName>Mechanical Engineering</fullName>
+                <default>false</default>
+                <label>Mechanical Engineering</label>
+            </value>
+            <value>
+                <fullName>Mechatronics</fullName>
+                <default>false</default>
+                <label>Mechatronics</label>
+            </value>
+            <value>
+                <fullName>Medical Devices</fullName>
+                <default>false</default>
+                <label>Medical Devices</label>
+            </value>
+            <value>
+                <fullName>Medical Imaging</fullName>
+                <default>false</default>
+                <label>Medical Imaging</label>
+            </value>
+            <value>
+                <fullName>Metallurgy</fullName>
+                <default>false</default>
+                <label>Metallurgy</label>
+            </value>
+            <value>
+                <fullName>MFA</fullName>
+                <default>false</default>
+                <label>MFA</label>
+            </value>
+            <value>
+                <fullName>Microbiology</fullName>
+                <default>false</default>
+                <label>Microbiology</label>
+            </value>
+            <value>
+                <fullName>Microcontrollers</fullName>
+                <default>false</default>
+                <label>Microcontrollers</label>
+            </value>
+            <value>
+                <fullName>Microservices</fullName>
+                <default>false</default>
+                <label>Microservices</label>
+            </value>
+            <value>
+                <fullName>Microsoft Excel</fullName>
+                <default>false</default>
+                <label>Microsoft Excel</label>
+            </value>
+            <value>
+                <fullName>Microwave Engineering</fullName>
+                <default>false</default>
+                <label>Microwave Engineering</label>
+            </value>
+            <value>
+                <fullName>Mine Planning</fullName>
+                <default>false</default>
+                <label>Mine Planning</label>
+            </value>
+            <value>
+                <fullName>Mineral Processing</fullName>
+                <default>false</default>
+                <label>Mineral Processing</label>
+            </value>
+            <value>
+                <fullName>Mining Engineering</fullName>
+                <default>false</default>
+                <label>Mining Engineering</label>
+            </value>
+            <value>
+                <fullName>Mining Safety</fullName>
+                <default>false</default>
+                <label>Mining Safety</label>
+            </value>
+            <value>
+                <fullName>MLOps</fullName>
+                <default>false</default>
+                <label>MLOps</label>
+            </value>
+            <value>
+                <fullName>Molecular Biology</fullName>
+                <default>false</default>
+                <label>Molecular Biology</label>
+            </value>
+            <value>
+                <fullName>MongoDB</fullName>
+                <default>false</default>
+                <label>MongoDB</label>
+            </value>
+            <value>
+                <fullName>MQTT</fullName>
+                <default>false</default>
+                <label>MQTT</label>
+            </value>
+            <value>
+                <fullName>MRI</fullName>
+                <default>false</default>
+                <label>MRI</label>
+            </value>
+            <value>
+                <fullName>MuleSoft</fullName>
+                <default>false</default>
+                <label>MuleSoft</label>
+            </value>
+            <value>
+                <fullName>MySQL</fullName>
+                <default>false</default>
+                <label>MySQL</label>
+            </value>
+            <value>
+                <fullName>Nanotechnology</fullName>
+                <default>false</default>
+                <label>Nanotechnology</label>
+            </value>
+            <value>
+                <fullName>Naval Architecture</fullName>
+                <default>false</default>
+                <label>Naval Architecture</label>
+            </value>
+            <value>
+                <fullName>Network Administration</fullName>
+                <default>false</default>
+                <label>Network Administration</label>
+            </value>
+            <value>
+                <fullName>Networking</fullName>
+                <default>false</default>
+                <label>Networking</label>
+            </value>
+            <value>
+                <fullName>Network Security</fullName>
+                <default>false</default>
+                <label>Network Security</label>
+            </value>
+            <value>
+                <fullName>Neural Networks</fullName>
+                <default>false</default>
+                <label>Neural Networks</label>
+            </value>
+            <value>
+                <fullName>Next.js</fullName>
+                <default>false</default>
+                <label>Next.js</label>
+            </value>
+            <value>
+                <fullName>NLP</fullName>
+                <default>false</default>
+                <label>NLP</label>
+            </value>
+            <value>
+                <fullName>Node.js</fullName>
+                <default>false</default>
+                <label>Node.js</label>
+            </value>
+            <value>
+                <fullName>NoSQL</fullName>
+                <default>false</default>
+                <label>NoSQL</label>
+            </value>
+            <value>
+                <fullName>Nuclear Engineering</fullName>
+                <default>false</default>
+                <label>Nuclear Engineering</label>
+            </value>
+            <value>
+                <fullName>Nuclear Safety</fullName>
+                <default>false</default>
+                <label>Nuclear Safety</label>
+            </value>
+            <value>
+                <fullName>NumPy</fullName>
+                <default>false</default>
+                <label>NumPy</label>
+            </value>
+            <value>
+                <fullName>OAuth</fullName>
+                <default>false</default>
+                <label>OAuth</label>
+            </value>
+            <value>
+                <fullName>Observability</fullName>
+                <default>false</default>
+                <label>Observability</label>
+            </value>
+            <value>
+                <fullName>Ocean Engineering</fullName>
+                <default>false</default>
+                <label>Ocean Engineering</label>
+            </value>
+            <value>
+                <fullName>Offshore Engineering</fullName>
+                <default>false</default>
+                <label>Offshore Engineering</label>
+            </value>
+            <value>
+                <fullName>OOP</fullName>
+                <default>false</default>
+                <label>OOP</label>
+            </value>
+            <value>
+                <fullName>OpenCV</fullName>
+                <default>false</default>
+                <label>OpenCV</label>
+            </value>
+            <value>
+                <fullName>Open Pit Mining</fullName>
+                <default>false</default>
+                <label>Open Pit Mining</label>
+            </value>
+            <value>
+                <fullName>Operating Systems</fullName>
+                <default>false</default>
+                <label>Operating Systems</label>
+            </value>
+            <value>
+                <fullName>Operations Management</fullName>
+                <default>false</default>
+                <label>Operations Management</label>
+            </value>
+            <value>
+                <fullName>Operations Research</fullName>
+                <default>false</default>
+                <label>Operations Research</label>
+            </value>
+            <value>
+                <fullName>Optical Engineering</fullName>
+                <default>false</default>
+                <label>Optical Engineering</label>
+            </value>
+            <value>
+                <fullName>Optimization</fullName>
+                <default>false</default>
+                <label>Optimization</label>
+            </value>
+            <value>
+                <fullName>Oracle</fullName>
+                <default>false</default>
+                <label>Oracle</label>
+            </value>
+            <value>
+                <fullName>OWASP</fullName>
+                <default>false</default>
+                <label>OWASP</label>
+            </value>
+            <value>
+                <fullName>Pandas</fullName>
+                <default>false</default>
+                <label>Pandas</label>
+            </value>
+            <value>
+                <fullName>Parallel Computing</fullName>
+                <default>false</default>
+                <label>Parallel Computing</label>
+            </value>
+            <value>
+                <fullName>PCB Design</fullName>
+                <default>false</default>
+                <label>PCB Design</label>
+            </value>
+            <value>
+                <fullName>PCR</fullName>
+                <default>false</default>
+                <label>PCR</label>
+            </value>
+            <value>
+                <fullName>Penetration Testing</fullName>
+                <default>false</default>
+                <label>Penetration Testing</label>
+            </value>
+            <value>
+                <fullName>Permission Sets</fullName>
+                <default>false</default>
+                <label>Permission Sets</label>
+            </value>
+            <value>
+                <fullName>Petrochemical Engineering</fullName>
+                <default>false</default>
+                <label>Petrochemical Engineering</label>
+            </value>
+            <value>
+                <fullName>Petroleum Engineering</fullName>
+                <default>false</default>
+                <label>Petroleum Engineering</label>
+            </value>
+            <value>
+                <fullName>Petroleum Geology</fullName>
+                <default>false</default>
+                <label>Petroleum Geology</label>
+            </value>
+            <value>
+                <fullName>Petrophysics</fullName>
+                <default>false</default>
+                <label>Petrophysics</label>
+            </value>
+            <value>
+                <fullName>Photonics</fullName>
+                <default>false</default>
+                <label>Photonics</label>
+            </value>
+            <value>
+                <fullName>PHP</fullName>
+                <default>false</default>
+                <label>PHP</label>
+            </value>
+            <value>
+                <fullName>Playwright</fullName>
+                <default>false</default>
+                <label>Playwright</label>
+            </value>
+            <value>
+                <fullName>PLC</fullName>
+                <default>false</default>
+                <label>PLC</label>
+            </value>
+            <value>
+                <fullName>Polymers</fullName>
+                <default>false</default>
+                <label>Polymers</label>
+            </value>
+            <value>
+                <fullName>PostgreSQL</fullName>
+                <default>false</default>
+                <label>PostgreSQL</label>
+            </value>
+            <value>
+                <fullName>Postman</fullName>
+                <default>false</default>
+                <label>Postman</label>
+            </value>
+            <value>
+                <fullName>Power BI</fullName>
+                <default>false</default>
+                <label>Power BI</label>
+            </value>
+            <value>
+                <fullName>Power Electronics</fullName>
+                <default>false</default>
+                <label>Power Electronics</label>
+            </value>
+            <value>
+                <fullName>Power Systems</fullName>
+                <default>false</default>
+                <label>Power Systems</label>
+            </value>
+            <value>
+                <fullName>Powertrain</fullName>
+                <default>false</default>
+                <label>Powertrain</label>
+            </value>
+            <value>
+                <fullName>Precision Agriculture</fullName>
+                <default>false</default>
+                <label>Precision Agriculture</label>
+            </value>
+            <value>
+                <fullName>Predictive Analytics</fullName>
+                <default>false</default>
+                <label>Predictive Analytics</label>
+            </value>
+            <value>
+                <fullName>Problem Solving</fullName>
+                <default>false</default>
+                <label>Problem Solving</label>
+            </value>
+            <value>
+                <fullName>Process Control</fullName>
+                <default>false</default>
+                <label>Process Control</label>
+            </value>
+            <value>
+                <fullName>Process Engineering</fullName>
+                <default>false</default>
+                <label>Process Engineering</label>
+            </value>
+            <value>
+                <fullName>Process Safety</fullName>
+                <default>false</default>
+                <label>Process Safety</label>
+            </value>
+            <value>
+                <fullName>Process Simulation</fullName>
+                <default>false</default>
+                <label>Process Simulation</label>
+            </value>
+            <value>
+                <fullName>Production Engineering</fullName>
+                <default>false</default>
+                <label>Production Engineering</label>
+            </value>
+            <value>
+                <fullName>Product Management</fullName>
+                <default>false</default>
+                <label>Product Management</label>
+            </value>
+            <value>
+                <fullName>Project Management</fullName>
+                <default>false</default>
+                <label>Project Management</label>
+            </value>
+            <value>
+                <fullName>Prompt Engineering</fullName>
+                <default>false</default>
+                <label>Prompt Engineering</label>
+            </value>
+            <value>
+                <fullName>Propulsion</fullName>
+                <default>false</default>
+                <label>Propulsion</label>
+            </value>
+            <value>
+                <fullName>Proteomics</fullName>
+                <default>false</default>
+                <label>Proteomics</label>
+            </value>
+            <value>
+                <fullName>Python</fullName>
+                <default>false</default>
+                <label>Python</label>
+            </value>
+            <value>
+                <fullName>PyTorch</fullName>
+                <default>false</default>
+                <label>PyTorch</label>
+            </value>
+            <value>
+                <fullName>Qiskit</fullName>
+                <default>false</default>
+                <label>Qiskit</label>
+            </value>
+            <value>
+                <fullName>Quality Assurance</fullName>
+                <default>false</default>
+                <label>Quality Assurance</label>
+            </value>
+            <value>
+                <fullName>Quality Management</fullName>
+                <default>false</default>
+                <label>Quality Management</label>
+            </value>
+            <value>
+                <fullName>Quantum Computing</fullName>
+                <default>false</default>
+                <label>Quantum Computing</label>
+            </value>
+            <value>
+                <fullName>Queueable Apex</fullName>
+                <default>false</default>
+                <label>Queueable Apex</label>
+            </value>
+            <value>
+                <fullName>R</fullName>
+                <default>false</default>
+                <label>R</label>
+            </value>
+            <value>
+                <fullName>Radiation Protection</fullName>
+                <default>false</default>
+                <label>Radiation Protection</label>
+            </value>
+            <value>
+                <fullName>RAG</fullName>
+                <default>false</default>
+                <label>RAG</label>
+            </value>
+            <value>
+                <fullName>Rapid Prototyping</fullName>
+                <default>false</default>
+                <label>Rapid Prototyping</label>
+            </value>
+            <value>
+                <fullName>Raspberry Pi</fullName>
+                <default>false</default>
+                <label>Raspberry Pi</label>
+            </value>
+            <value>
+                <fullName>RDS</fullName>
+                <default>false</default>
+                <label>RDS</label>
+            </value>
+            <value>
+                <fullName>React</fullName>
+                <default>false</default>
+                <label>React</label>
+            </value>
+            <value>
+                <fullName>React Native</fullName>
+                <default>false</default>
+                <label>React Native</label>
+            </value>
+            <value>
+                <fullName>Reactor Design</fullName>
+                <default>false</default>
+                <label>Reactor Design</label>
+            </value>
+            <value>
+                <fullName>Redis</fullName>
+                <default>false</default>
+                <label>Redis</label>
+            </value>
+            <value>
+                <fullName>Reinforcement Learning</fullName>
+                <default>false</default>
+                <label>Reinforcement Learning</label>
+            </value>
+            <value>
+                <fullName>Renewable Energy</fullName>
+                <default>false</default>
+                <label>Renewable Energy</label>
+            </value>
+            <value>
+                <fullName>Requirements Engineering</fullName>
+                <default>false</default>
+                <label>Requirements Engineering</label>
+            </value>
+            <value>
+                <fullName>Reservoir Engineering</fullName>
+                <default>false</default>
+                <label>Reservoir Engineering</label>
+            </value>
+            <value>
+                <fullName>REST API</fullName>
+                <default>false</default>
+                <label>REST API</label>
+            </value>
+            <value>
+                <fullName>Revit</fullName>
+                <default>false</default>
+                <label>Revit</label>
+            </value>
+            <value>
+                <fullName>RF Engineering</fullName>
+                <default>false</default>
+                <label>RF Engineering</label>
+            </value>
+            <value>
+                <fullName>RISC-V</fullName>
+                <default>false</default>
+                <label>RISC-V</label>
+            </value>
+            <value>
+                <fullName>Robotics</fullName>
+                <default>false</default>
+                <label>Robotics</label>
+            </value>
+            <value>
+                <fullName>Robotics Engineering</fullName>
+                <default>false</default>
+                <label>Robotics Engineering</label>
+            </value>
+            <value>
+                <fullName>Robot Kinematics</fullName>
+                <default>false</default>
+                <label>Robot Kinematics</label>
+            </value>
+            <value>
+                <fullName>Rock Mechanics</fullName>
+                <default>false</default>
+                <label>Rock Mechanics</label>
+            </value>
+            <value>
+                <fullName>ROS</fullName>
+                <default>false</default>
+                <label>ROS</label>
+            </value>
+            <value>
+                <fullName>ROS2</fullName>
+                <default>false</default>
+                <label>ROS2</label>
+            </value>
+            <value>
+                <fullName>ROV</fullName>
+                <default>false</default>
+                <label>ROV</label>
+            </value>
+            <value>
+                <fullName>RTOS</fullName>
+                <default>false</default>
+                <label>RTOS</label>
+            </value>
+            <value>
+                <fullName>Ruby</fullName>
+                <default>false</default>
+                <label>Ruby</label>
+            </value>
+            <value>
+                <fullName>Rust</fullName>
+                <default>false</default>
+                <label>Rust</label>
+            </value>
+            <value>
+                <fullName>S3</fullName>
+                <default>false</default>
+                <label>S3</label>
+            </value>
+            <value>
+                <fullName>Salesforce</fullName>
+                <default>false</default>
+                <label>Salesforce</label>
+            </value>
+            <value>
+                <fullName>Salesforce Administration</fullName>
+                <default>false</default>
+                <label>Salesforce Administration</label>
+            </value>
+            <value>
+                <fullName>Salesforce APIs</fullName>
+                <default>false</default>
+                <label>Salesforce APIs</label>
+            </value>
+            <value>
+                <fullName>Salesforce Architecture</fullName>
+                <default>false</default>
+                <label>Salesforce Architecture</label>
+            </value>
+            <value>
+                <fullName>Salesforce CRM</fullName>
+                <default>false</default>
+                <label>Salesforce CRM</label>
+            </value>
+            <value>
+                <fullName>Salesforce Dashboards</fullName>
+                <default>false</default>
+                <label>Salesforce Dashboards</label>
+            </value>
+            <value>
+                <fullName>Salesforce Development</fullName>
+                <default>false</default>
+                <label>Salesforce Development</label>
+            </value>
+            <value>
+                <fullName>Salesforce Flow</fullName>
+                <default>false</default>
+                <label>Salesforce Flow</label>
+            </value>
+            <value>
+                <fullName>Salesforce Integration</fullName>
+                <default>false</default>
+                <label>Salesforce Integration</label>
+            </value>
+            <value>
+                <fullName>Salesforce Reports</fullName>
+                <default>false</default>
+                <label>Salesforce Reports</label>
+            </value>
+            <value>
+                <fullName>Salesforce Security</fullName>
+                <default>false</default>
+                <label>Salesforce Security</label>
+            </value>
+            <value>
+                <fullName>Salesforce Triggers</fullName>
+                <default>false</default>
+                <label>Salesforce Triggers</label>
+            </value>
+            <value>
+                <fullName>SAP</fullName>
+                <default>false</default>
+                <label>SAP</label>
+            </value>
+            <value>
+                <fullName>Satellite Communication</fullName>
+                <default>false</default>
+                <label>Satellite Communication</label>
+            </value>
+            <value>
+                <fullName>Satellite Engineering</fullName>
+                <default>false</default>
+                <label>Satellite Engineering</label>
+            </value>
+            <value>
+                <fullName>SCADA</fullName>
+                <default>false</default>
+                <label>SCADA</label>
+            </value>
+            <value>
+                <fullName>Scala</fullName>
+                <default>false</default>
+                <label>Scala</label>
+            </value>
+            <value>
+                <fullName>Scikit-learn</fullName>
+                <default>false</default>
+                <label>Scikit-learn</label>
+            </value>
+            <value>
+                <fullName>Scrum</fullName>
+                <default>false</default>
+                <label>Scrum</label>
+            </value>
+            <value>
+                <fullName>Selenium</fullName>
+                <default>false</default>
+                <label>Selenium</label>
+            </value>
+            <value>
+                <fullName>Sensor Fusion</fullName>
+                <default>false</default>
+                <label>Sensor Fusion</label>
+            </value>
+            <value>
+                <fullName>Ship Design</fullName>
+                <default>false</default>
+                <label>Ship Design</label>
+            </value>
+            <value>
+                <fullName>SIEM</fullName>
+                <default>false</default>
+                <label>SIEM</label>
+            </value>
+            <value>
+                <fullName>Six Sigma</fullName>
+                <default>false</default>
+                <label>Six Sigma</label>
+            </value>
+            <value>
+                <fullName>SLAM</fullName>
+                <default>false</default>
+                <label>SLAM</label>
+            </value>
+            <value>
+                <fullName>Smart Agriculture</fullName>
+                <default>false</default>
+                <label>Smart Agriculture</label>
+            </value>
+            <value>
+                <fullName>Smart Grid</fullName>
+                <default>false</default>
+                <label>Smart Grid</label>
+            </value>
+            <value>
+                <fullName>Smart Manufacturing</fullName>
+                <default>false</default>
+                <label>Smart Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Snowflake</fullName>
+                <default>false</default>
+                <label>Snowflake</label>
+            </value>
+            <value>
+                <fullName>SOC</fullName>
+                <default>false</default>
+                <label>SOC</label>
+            </value>
+            <value>
+                <fullName>Software Architecture</fullName>
+                <default>false</default>
+                <label>Software Architecture</label>
+            </value>
+            <value>
+                <fullName>Software Engineering</fullName>
+                <default>false</default>
+                <label>Software Engineering</label>
+            </value>
+            <value>
+                <fullName>Software Testing</fullName>
+                <default>false</default>
+                <label>Software Testing</label>
+            </value>
+            <value>
+                <fullName>Solar Energy</fullName>
+                <default>false</default>
+                <label>Solar Energy</label>
+            </value>
+            <value>
+                <fullName>SOLID</fullName>
+                <default>false</default>
+                <label>SOLID</label>
+            </value>
+            <value>
+                <fullName>Solidity</fullName>
+                <default>false</default>
+                <label>Solidity</label>
+            </value>
+            <value>
+                <fullName>SolidWorks</fullName>
+                <default>false</default>
+                <label>SolidWorks</label>
+            </value>
+            <value>
+                <fullName>SOQL</fullName>
+                <default>false</default>
+                <label>SOQL</label>
+            </value>
+            <value>
+                <fullName>SOSL</fullName>
+                <default>false</default>
+                <label>SOSL</label>
+            </value>
+            <value>
+                <fullName>Spacecraft Design</fullName>
+                <default>false</default>
+                <label>Spacecraft Design</label>
+            </value>
+            <value>
+                <fullName>Spring Boot</fullName>
+                <default>false</default>
+                <label>Spring Boot</label>
+            </value>
+            <value>
+                <fullName>SQL</fullName>
+                <default>false</default>
+                <label>SQL</label>
+            </value>
+            <value>
+                <fullName>SQL Server</fullName>
+                <default>false</default>
+                <label>SQL Server</label>
+            </value>
+            <value>
+                <fullName>SRE</fullName>
+                <default>false</default>
+                <label>SRE</label>
+            </value>
+            <value>
+                <fullName>STAAD Pro</fullName>
+                <default>false</default>
+                <label>STAAD Pro</label>
+            </value>
+            <value>
+                <fullName>Statistics</fullName>
+                <default>false</default>
+                <label>Statistics</label>
+            </value>
+            <value>
+                <fullName>Steel Design</fullName>
+                <default>false</default>
+                <label>Steel Design</label>
+            </value>
+            <value>
+                <fullName>STM32</fullName>
+                <default>false</default>
+                <label>STM32</label>
+            </value>
+            <value>
+                <fullName>Structural Analysis</fullName>
+                <default>false</default>
+                <label>Structural Analysis</label>
+            </value>
+            <value>
+                <fullName>Structural Engineering</fullName>
+                <default>false</default>
+                <label>Structural Engineering</label>
+            </value>
+            <value>
+                <fullName>Supply Chain</fullName>
+                <default>false</default>
+                <label>Supply Chain</label>
+            </value>
+            <value>
+                <fullName>Surveying</fullName>
+                <default>false</default>
+                <label>Surveying</label>
+            </value>
+            <value>
+                <fullName>Sustainability</fullName>
+                <default>false</default>
+                <label>Sustainability</label>
+            </value>
+            <value>
+                <fullName>Swift</fullName>
+                <default>false</default>
+                <label>Swift</label>
+            </value>
+            <value>
+                <fullName>Synthetic Biology</fullName>
+                <default>false</default>
+                <label>Synthetic Biology</label>
+            </value>
+            <value>
+                <fullName>System Administration</fullName>
+                <default>false</default>
+                <label>System Administration</label>
+            </value>
+            <value>
+                <fullName>System Design</fullName>
+                <default>false</default>
+                <label>System Design</label>
+            </value>
+            <value>
+                <fullName>Tableau</fullName>
+                <default>false</default>
+                <label>Tableau</label>
+            </value>
+            <value>
+                <fullName>TCP/IP</fullName>
+                <default>false</default>
+                <label>TCP/IP</label>
+            </value>
+            <value>
+                <fullName>Technical Writing</fullName>
+                <default>false</default>
+                <label>Technical Writing</label>
+            </value>
+            <value>
+                <fullName>Telecommunications</fullName>
+                <default>false</default>
+                <label>Telecommunications</label>
+            </value>
+            <value>
+                <fullName>TensorFlow</fullName>
+                <default>false</default>
+                <label>TensorFlow</label>
+            </value>
+            <value>
+                <fullName>Terraform</fullName>
+                <default>false</default>
+                <label>Terraform</label>
+            </value>
+            <value>
+                <fullName>Test Automation</fullName>
+                <default>false</default>
+                <label>Test Automation</label>
+            </value>
+            <value>
+                <fullName>Thermodynamics</fullName>
+                <default>false</default>
+                <label>Thermodynamics</label>
+            </value>
+            <value>
+                <fullName>Threat Intelligence</fullName>
+                <default>false</default>
+                <label>Threat Intelligence</label>
+            </value>
+            <value>
+                <fullName>Transformers</fullName>
+                <default>false</default>
+                <label>Transformers</label>
+            </value>
+            <value>
+                <fullName>Transportation Engineering</fullName>
+                <default>false</default>
+                <label>Transportation Engineering</label>
+            </value>
+            <value>
+                <fullName>TypeScript</fullName>
+                <default>false</default>
+                <label>TypeScript</label>
+            </value>
+            <value>
+                <fullName>UAV</fullName>
+                <default>false</default>
+                <label>UAV</label>
+            </value>
+            <value>
+                <fullName>UI Development</fullName>
+                <default>false</default>
+                <label>UI Development</label>
+            </value>
+            <value>
+                <fullName>Ultrasound</fullName>
+                <default>false</default>
+                <label>Ultrasound</label>
+            </value>
+            <value>
+                <fullName>Underground Mining</fullName>
+                <default>false</default>
+                <label>Underground Mining</label>
+            </value>
+            <value>
+                <fullName>Unit Testing</fullName>
+                <default>false</default>
+                <label>Unit Testing</label>
+            </value>
+            <value>
+                <fullName>UX Development</fullName>
+                <default>false</default>
+                <label>UX Development</label>
+            </value>
+            <value>
+                <fullName>Vehicle Dynamics</fullName>
+                <default>false</default>
+                <label>Vehicle Dynamics</label>
+            </value>
+            <value>
+                <fullName>Verilog</fullName>
+                <default>false</default>
+                <label>Verilog</label>
+            </value>
+            <value>
+                <fullName>VHDL</fullName>
+                <default>false</default>
+                <label>VHDL</label>
+            </value>
+            <value>
+                <fullName>Virtualization</fullName>
+                <default>false</default>
+                <label>Virtualization</label>
+            </value>
+            <value>
+                <fullName>Virtual Reality</fullName>
+                <default>false</default>
+                <label>Virtual Reality</label>
+            </value>
+            <value>
+                <fullName>Visualforce</fullName>
+                <default>false</default>
+                <label>Visualforce</label>
+            </value>
+            <value>
+                <fullName>VLSI</fullName>
+                <default>false</default>
+                <label>VLSI</label>
+            </value>
+            <value>
+                <fullName>VMware</fullName>
+                <default>false</default>
+                <label>VMware</label>
+            </value>
+            <value>
+                <fullName>VPC</fullName>
+                <default>false</default>
+                <label>VPC</label>
+            </value>
+            <value>
+                <fullName>VPN</fullName>
+                <default>false</default>
+                <label>VPN</label>
+            </value>
+            <value>
+                <fullName>Vue</fullName>
+                <default>false</default>
+                <label>Vue</label>
+            </value>
+            <value>
+                <fullName>Vulnerability Management</fullName>
+                <default>false</default>
+                <label>Vulnerability Management</label>
+            </value>
+            <value>
+                <fullName>Wastewater Treatment</fullName>
+                <default>false</default>
+                <label>Wastewater Treatment</label>
+            </value>
+            <value>
+                <fullName>Water Treatment</fullName>
+                <default>false</default>
+                <label>Water Treatment</label>
+            </value>
+            <value>
+                <fullName>Web3</fullName>
+                <default>false</default>
+                <label>Web3</label>
+            </value>
+            <value>
+                <fullName>Web Development</fullName>
+                <default>false</default>
+                <label>Web Development</label>
+            </value>
+            <value>
+                <fullName>WebSockets</fullName>
+                <default>false</default>
+                <label>WebSockets</label>
+            </value>
+            <value>
+                <fullName>Welding</fullName>
+                <default>false</default>
+                <label>Welding</label>
+            </value>
+            <value>
+                <fullName>Well Logging</fullName>
+                <default>false</default>
+                <label>Well Logging</label>
+            </value>
+            <value>
+                <fullName>Wind Energy</fullName>
+                <default>false</default>
+                <label>Wind Energy</label>
+            </value>
+            <value>
+                <fullName>Windows Server</fullName>
+                <default>false</default>
+                <label>Windows Server</label>
+            </value>
+            <value>
+                <fullName>XML</fullName>
+                <default>false</default>
+                <label>XML</label>
+            </value>
+            <value>
+                <fullName>Zero Trust</fullName>
+                <default>false</default>
+                <label>Zero Trust</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>10</visibleLines>
+</CustomField>
